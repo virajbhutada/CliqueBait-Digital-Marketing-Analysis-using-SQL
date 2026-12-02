@@ -71,7 +71,7 @@ During the analysis process, various outputs were generated to document and comm
 
 ## Entity-Relationship Diagram
 
-![ER-Diagram](https://github.com/virajbhutada/CliqueBait-Digital-Marketing-Analysis-using-SQL/assets/143819712/f676b8c0-a09a-490f-810a-ef22eb19608e)
+![ER-Diagram](https://github.com/virajbhutada/CliqueBait-Digital-Marketing-Analysis-using-SQL/blob/main/assets/ER-Diagram.png)
 
 *The Entity-Relationship Diagram provides a visual representation of the database schema used in the analysis, illustrating the relationships between different entities and their attributes.*
 
