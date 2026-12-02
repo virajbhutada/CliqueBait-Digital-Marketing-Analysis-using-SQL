@@ -4,19 +4,19 @@
 
 This project aims to conduct a comprehensive digital marketing analysis for the Clique Bait food app, utilizing advanced **SQL** techniques. The objective is to extract actionable insights from user behavior, campaign performance, product interactions, and page engagement data to optimize marketing strategies and drive business growth in the competitive digital landscape.
 
+
+
 ## Key Findings 📊
 
-During the analysis, several key findings emerged, providing valuable insights into various aspects of the Clique Bait food app's digital marketing strategies:
+During the analysis of **500** unique users across **3,564** unique visits (**1,782** distinct cookies and **32,734** total events), several measurable insights emerged to guide marketing decisions:
 
-- **Identification of High-Performing Campaigns**: Through detailed analysis, we identified campaigns that demonstrated exceptional performance metrics, such as high engagement rates, conversion rates, and return on investment (ROI). By understanding the characteristics and attributes of these successful campaigns, businesses can refine their targeting strategies and allocate resources more effectively to maximize results.
-
-- **Understanding User Behavior Patterns**: By delving into user interaction data, we uncovered valuable insights into user behavior patterns across different stages of the customer journey. This included identifying common pathways users take through the app, key touchpoints that drive engagement, and potential areas for improvement in user experience. Understanding these patterns enables businesses to tailor their marketing efforts and messaging to better resonate with their target audience.
-
-- **Analysis of Product Performance**: Our analysis provided detailed insights into the performance of individual products within the Clique Bait app. This included metrics such as product views, add-to-cart rates, conversion rates, and revenue generated. By identifying top-performing products as well as those with room for improvement, businesses can prioritize marketing efforts, optimize product presentation, and refine their product offerings to meet customer needs more effectively.
-
-- **Measurement of Marketing Effectiveness**: Through rigorous analysis of marketing initiatives and campaigns, we measured their effectiveness in driving user engagement, conversions, and overall business objectives. By quantifying key performance indicators (KPIs) such as click-through rates, conversion rates, and customer acquisition costs, businesses can make data-driven decisions to optimize their marketing strategies, allocate budgets more efficiently, and achieve better results.
-
-These key findings provide actionable insights that can inform strategic decision-making, drive performance improvements, and ultimately contribute to the success of the **Clique Bait** food app in the competitive digital landscape.
+- **High-Performing Campaigns & Conversion Rates**: Across all tracked sessions, **49.86%** of visits resulted in a completed purchase (**1,777** total orders), while **50.14%** ended without a purchase. Analyzing ad interactions revealed that visits with an ad click achieved an **88.89%** purchase rate and visits with an ad impression reached **84.13%**, dramatically outperforming non-impression visits at **38.69%**. By isolating the targeting and messaging behind these high-converting ad placements, marketing teams can reallocate budget toward top-performing promotions to maximize ROI.
+  
+- **Understanding User Behavior & Seasonal Trends**: Tracking monthly user activity showed that platform engagement peaked in **February** with **1,488** unique visits and **13,645** total events (up from **876** visits in January and **916** in March). Mapping event sequences across the customer journey—where `Page View >> Ad Impression >> Ad Click >> Add to Cart >> Purchase` was the most frequent conversion pathway—also revealed that **15.50%** of visits reached the checkout page without finalizing a purchase. Streamlining the checkout flow and triggering cart-recovery reminders can directly convert these high-intent drop-offs.
+  
+- **Analysis of Product & Category Performance**: Across product categories, **Shellfish** led total performance with **6,204** page views, **3,792** cart additions, and **2,898** purchases, followed by **Fish** (**2,115** purchases) and **Luxury** (**1,404** purchases). At the item level, **Lobster** achieved the highest conversion efficiency with **754** purchases (**77.89%** cart-to-purchase rate and **48.74%** view-to-purchase rate), while **Oyster** captured the most page views (**1,568**). Conversely, **Russian Caviar** suffered the highest cart abandonment rate at **26.32%** (**249** abandoned carts), signaling an opportunity for targeted retargeting or bundle discounts.
+  
+- **Measurement of Marketing Effectiveness**: Quantifying end-to-end funnel benchmarks across all product pages established an average **60.95%** view-to-cart rate, **75.93%** cart-to-purchase rate, and **24.07%** cart abandonment rate. Additionally, **All Products** served as the primary entry hub with **3,174** page views (and **1,027** single-page bounces), while user retention across multiple visits reached **100%**. These metrics give stakeholders a clear framework to optimize landing page layouts, reduce bounce rates, and sustain long-term customer growth.
 
 
 ---
